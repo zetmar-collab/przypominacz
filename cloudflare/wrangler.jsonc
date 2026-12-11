@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "pages-przypominacz",
+  "main": "worker.mjs",
+  "account_id": "178f4e9ed00913841c754aeedc1bee67",
+  "compatibility_date": "2026-12-11",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": false,
+  "send_metrics": false,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/api/*",
+      "/.netlify/functions/*"
+    ]
+  },
+  "routes": [
+    {
+      "pattern": "przypominacz.zetmar.com.pl",
+      "custom_domain": true
+    }
+  ]
+}
